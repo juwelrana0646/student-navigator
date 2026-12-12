@@ -1,0 +1,1725 @@
+[
+    {
+        "id": "health-insurance",
+        "title": "Pay Health Insurance",
+        "description": "Check what you owe and pay your premium.",
+        "category": "health",
+        "type": "guide",
+        "appImage": "images/nhis.png",
+        "icon": "🏥",
+        "website": "https://www.nhis.or.kr/english/index.do",
+        "simulator": "https://www.nhis.or.kr/emulator/",
+        "keywords": [
+            "NHIS",
+            "insurance",
+            "hospital",
+            "건강보험",
+            "unpaid bill",
+            "보험료 납부"
+        ],
+        "steps": [
+            {
+                "title": "Open the app",
+                "view": "launch",
+                "korean": "건강보험25시",
+                "description": "Open 건강보험25시 on your phone."
+            },
+            {
+                "title": "Find login",
+                "view": "login",
+                "korean": "로그인",
+                "description": "Tap 로그인 (Log in) near the top of the home screen."
+            },
+            {
+                "title": "Sign in",
+                "view": "methods",
+                "korean": "로그인 방법을 선택하세요.",
+                "description": "Choose an authentication method available to you and sign in."
+            },
+            {
+                "title": "Pay your premium",
+                "view": "pay",
+                "korean": "보험료 납부",
+                "description": "Select 보험료 납부 (Pay insurance premium). Check the outstanding amount and follow the payment instructions shown in your app."
+            }
+        ]
+    },
+    {
+        "id": "health-check",
+        "title": "Check Health Insurance",
+        "description": "Check your coverage and regional premiums.",
+        "category": "health",
+        "type": "guide",
+        "appImage": "images/nhis.png",
+        "icon": "🏥",
+        "website": "https://www.nhis.or.kr/english/index.do",
+        "simulator": "https://www.nhis.or.kr/emulator/",
+        "keywords": [
+            "NHIS",
+            "insurance",
+            "hospital",
+            "건강보험",
+            "unpaid bill",
+            "간편",
+            "건강보험 자격조회",
+            "간편",
+            "지역보험료 조회"
+        ],
+        "steps": [
+            {
+                "title": "Open the app",
+                "view": "launch",
+                "korean": "건강보험25시",
+                "description": "Open 건강보험25시 on your phone."
+            },
+            {
+                "title": "Find login",
+                "view": "login",
+                "korean": "로그인",
+                "description": "Tap 로그인 (Log in) near the top of the home screen."
+            },
+            {
+                "title": "Sign in",
+                "view": "methods",
+                "korean": "로그인 방법을 선택하세요.",
+                "description": "Choose an authentication method available to you and sign in."
+            },
+            {
+                "title": "Find Simple mode",
+                "view": "simple",
+                "korean": "간편",
+                "description": "Turn on 간편 (Simple mode) at the top of the home screen."
+            },
+            {
+                "title": "Check coverage",
+                "view": "eligibility",
+                "korean": "건강보험 자격조회",
+                "description": "Tap 건강보험 자격조회 (Insurance eligibility) to check whether you are covered."
+            },
+            {
+                "title": "Return to the standard view",
+                "view": "standard",
+                "korean": "간편",
+                "description": "On the home screen, turn off 간편 (Simple mode) to see the service grid."
+            },
+            {
+                "title": "Check regional premiums",
+                "view": "premium",
+                "korean": "지역보험료 조회",
+                "description": "Select 지역보험료 조회 (Regional premium inquiry) to see the premiums assessed for you."
+            }
+        ]
+    },
+    {
+        "id": "mobile-arc",
+        "title": "Mobile Residence Card",
+        "category": "visa",
+        "type": "tip",
+        "icon": "🪪",
+        "description": "Carry your residence card digitally on your smartphone.",
+        "keywords": [
+            "ARC",
+            "mobile ID",
+            "immigration",
+            "외국인등록증"
+        ],
+        "website": "https://www.mobileid.go.kr/",
+        "phone": "1345",
+        "appImage": "images/mobile-id.png",
+        "appLink": "https://play.google.com/store/apps/details?id=kr.go.mobileid",
+        "iosLink": "https://apps.apple.com/kr/app/id1599450372",
+        "steps": [
+            {
+                "title": "Download the Mobile ID app",
+                "description": "Search for 모바일신분증 in the App Store or Google Play.",
+                "image": "images/mobile-arc-step1.png",
+                "korean": "모바일신분증",
+                "english": "Mobile ID"
+            },
+            {
+                "title": "Check your residence card",
+                "description": "Look for the Mobile ID logo on the lower-left corner of your physical ARC.",
+                "image": "images/mobile-arc-step2.png",
+                "korean": "외국인등록증",
+                "english": "Residence card"
+            },
+            {
+                "title": "If you have an IC residence card",
+                "description": "Open the app and hold your residence card against the back of your phone. Complete identity verification.",
+                "image": "images/mobile-arc-step3.png",
+                "korean": "본인인증",
+                "english": "Identity verification"
+            },
+            {
+                "title": "If you have an older residence card",
+                "description": "Visit an immigration office with your physical ARC and scan the QR code provided by the officer.",
+                "image": "images/mobile-arc-step4.png",
+                "korean": "QR 코드",
+                "english": "QR code"
+            },
+            {
+                "title": "Start using your mobile ARC",
+                "description": "Once activated, use your digital residence card at supported services.",
+                "image": "images/mobile-arc-step5.png",
+                "korean": "모바일 외국인등록증",
+                "english": "Mobile residence card"
+            },
+            {
+                "title": "Useful information",
+                "description": "Replacing your physical ARC with an IC card costs 35,000 won. The QR issuance method is available without replacing your card. Call 1345 for assistance.",
+                "image": "images/mobile-arc-step6.png",
+                "korean": "발급 안내",
+                "english": "Issuance information"
+            }
+        ],
+        "verified": true,
+        "section": "Residence Card & Immigration Services"
+    },
+    {
+        "id": "k-pass",
+        "title": "Save Money on Transportation",
+        "category": "transport",
+        "type": "tip",
+        "icon": "🚌",
+        "description": "Get cashback on bus and subway fares using K-Pass.",
+        "keywords": [
+            "K-Pass",
+            "KakaoPay",
+            "bus",
+            "subway",
+            "cashback",
+            "교통카드"
+        ],
+        "website": "https://korea-pass.kr/",
+        "phone": "031-427-4415",
+        "appImage": "images/kpass.png",
+        "appLink": "https://play.google.com/store/apps/details?id=kr.or.kotsa.watc",
+        "iosLink": "https://apps.apple.com/kr/app/id1538531939",
+        "steps": [
+            {
+                "title": "Check your eligibility",
+                "description": "Foreign residents aged 19 or older with a registered address in a participating area and supported identity verification can apply.",
+                "image": "images/k-pass-step1.png",
+                "korean": "가입 조건",
+                "english": "Eligibility"
+            },
+            {
+                "title": "Get a K-Pass card",
+                "description": "Android users can apply for a mobile transportation card through KakaoPay. iPhone users can obtain a supported physical K-Pass card.",
+                "appImage": "images/kpass.png",
+                "korean": "교통카드",
+                "english": "Transit card",
+                "image": "images/k-pass-step2.png"
+            },
+            {
+                "title": "Register your card",
+                "description": "Download the official K-Pass app or visit its website. Complete registration and enter your card number.",
+                "image": "images/k-pass-step3.png",
+                "korean": "카드 등록",
+                "english": "Register card"
+            },
+            {
+                "title": "Use public transportation",
+                "description": "Use your registered card when taking buses and subways. Monthly refunds generally require at least 15 eligible trips.",
+                "image": "images/k-pass-step4.png",
+                "korean": "대중교통",
+                "english": "Public transport"
+            },
+            {
+                "title": "Receive cashback",
+                "description": "Eligible young adults aged 19 to 34 can receive a 30% basic refund. The 2026 system can automatically apply a more favorable refund method.",
+                "image": "images/k-pass-step5.png",
+                "korean": "환급",
+                "english": "Refund"
+            },
+            {
+                "title": "Extra KakaoPay benefits",
+                "description": "Check KakaoPay for additional transportation rewards. Promotional benefits and eligibility may change.",
+                "image": "images/k-pass-step6.png",
+                "korean": "추가 혜택",
+                "english": "Extra benefits"
+            }
+        ],
+        "verified": true
+    },
+    {
+        "id": "university-wifi",
+        "title": "Free Campus Wi-Fi",
+        "category": "university",
+        "type": "guide",
+        "icon": "📶",
+        "description": "Connect to campus Wi-Fi and save your mobile data.",
+        "keywords": [
+            "wifi",
+            "internet",
+            "campus",
+            "Kyungsung University",
+            "와이파이"
+        ],
+        "website": "https://kscms.ks.ac.kr/kor/CMS/Contents/Contents.do?mCode=MN110",
+        "phone": "051-663-4114",
+        "appImage": "images/wifi.png",
+        "steps": [
+            {
+                "title": "Open Wi-Fi settings",
+                "description": "Open Settings on your smartphone or laptop and turn on Wi-Fi.",
+                "image": "images/university-wifi-step1.png",
+                "korean": "설정",
+                "english": "Settings"
+            },
+            {
+                "title": "Find the university network",
+                "description": "Check the official Kyungsung University Wi-Fi guide for the correct network name.",
+                "image": "images/university-wifi-step2.png",
+                "korean": "학교 와이파이",
+                "english": "Campus Wi-Fi"
+            },
+            {
+                "title": "Connect to the network",
+                "description": "Follow the university's connection and authentication instructions.",
+                "image": "images/university-wifi-step3.png",
+                "korean": "연결",
+                "english": "Connect"
+            },
+            {
+                "title": "Connection problems?",
+                "description": "Contact the university and ask for IT support.",
+                "image": "images/university-wifi-step4.png",
+                "korean": "기술 지원",
+                "english": "Technical support"
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "kakao-taxi",
+        "title": "Kakao Taxi Without Card Registration",
+        "category": "apps",
+        "type": "tip",
+        "icon": "🚕",
+        "description": "Book a regular taxi without registering your bank card.",
+        "keywords": [
+            "taxi",
+            "Kakao T",
+            "k.ride",
+            "cash",
+            "카카오택시",
+            "transport"
+        ],
+        "website": "https://www.kakaomobility.com/service-kakaot/taxi",
+        "phone": "",
+        "appImage": "images/taxi.png",
+        "steps": [
+            {
+                "title": "Download Kakao T",
+                "description": "Search for 카카오 T in Google Play or the App Store and sign in.",
+                "image": "images/kakao-taxi-step1.png",
+                "korean": "카카오 T",
+                "english": "Kakao T"
+            },
+            {
+                "title": "Select Taxi",
+                "description": "Tap 택시 (Taxi) on the homepage.",
+                "image": "images/kakao-taxi-step2.png",
+                "korean": "택시",
+                "english": "Taxi"
+            },
+            {
+                "title": "Choose your destination",
+                "description": "Enter your pickup location and destination.",
+                "image": "images/kakao-taxi-step3.png",
+                "korean": "도착지",
+                "english": "Destination"
+            },
+            {
+                "title": "Select a regular taxi",
+                "description": "Choose 일반호출 (Regular Call).",
+                "image": "images/kakao-taxi-step4.png",
+                "korean": "일반호출",
+                "english": "Regular call"
+            },
+            {
+                "title": "Change the payment method",
+                "description": "Choose 직접결제 (Direct Payment) to pay the driver without registering a bank card.",
+                "image": "images/kakao-taxi-step5.png",
+                "korean": "직접결제",
+                "english": "Direct payment"
+            },
+            {
+                "title": "Request your taxi",
+                "description": "Tap 호출하기 (Request Taxi). Pay the driver when you arrive.",
+                "image": "images/kakao-taxi-step6.png",
+                "korean": "호출하기",
+                "english": "Request taxi"
+            },
+            {
+                "title": "Alternative app",
+                "description": "Try k.ride if you do not have a Kakao account. Separate registration and a supported payment method are required.",
+                "image": "images/kakao-taxi-step7.png",
+                "korean": "대체 앱",
+                "english": "Alternative app"
+            },
+            {
+                "title": "Customer support",
+                "description": "Open 내 정보 (My Info) and select 서비스 문의 (Service Inquiry).",
+                "image": "images/kakao-taxi-step8.png",
+                "korean": "서비스 문의",
+                "english": "Service inquiry"
+            }
+        ],
+        "verified": true
+    },
+    {
+        "id": "electricity-bill",
+        "title": "Electricity Bill via KakaoTalk",
+        "category": "utilities",
+        "type": "guide",
+        "icon": "⚡",
+        "description": "Receive and pay electricity bills through KakaoTalk without installing a separate electricity app.",
+        "keywords": [
+            "electricity",
+            "KakaoPay",
+            "KakaoTalk",
+            "KEPCO",
+            "전기요금",
+            "bill"
+        ],
+        "website": "",
+        "phone": "123",
+        "appImage": "images/kepco.png",
+        "steps": [
+            {
+                "title": "Open KakaoPay",
+                "description": "Open KakaoPay from KakaoTalk and tap the search icon.",
+                "image": "images/electricity-step1.png",
+                "korean": "검색",
+                "english": "Search",
+                "highlight": [
+                    68,
+                    6,
+                    10,
+                    5
+                ]
+            },
+            {
+                "title": "Search for Bills",
+                "description": "Search 청구서 (Bills) and select the service with the green icon.",
+                "image": "images/electricity-step2.png",
+                "korean": "청구서",
+                "english": "Bills",
+                "highlight": [
+                    4,
+                    64,
+                    27,
+                    5
+                ]
+            },
+            {
+                "title": "Select Electricity",
+                "description": "Tap the + button beside 전기요금 (Electricity Bill).",
+                "image": "images/electricity-step3.png",
+                "korean": "전기요금 +",
+                "english": "Electricity bill • Add",
+                "highlight": [
+                    85,
+                    38,
+                    10,
+                    5
+                ]
+            },
+            {
+                "title": "Register for electronic bills",
+                "description": "Tap 카톡으로 받아보기 (Receive via KakaoTalk) and follow the registration instructions. Only register if you are responsible for the electricity bill.",
+                "image": "images/electricity-step4.png",
+                "korean": "카톡으로 받아보기",
+                "english": "Receive via KakaoTalk",
+                "highlight": [
+                    4,
+                    89,
+                    92,
+                    7
+                ]
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "gas-bill",
+        "title": "Gas Bill via KakaoTalk",
+        "category": "utilities",
+        "type": "guide",
+        "icon": "🔥",
+        "description": "Check and pay your Busan gas bills directly through KakaoTalk.",
+        "keywords": [
+            "gas",
+            "KakaoTalk",
+            "부산도시가스",
+            "bill"
+        ],
+        "website": "",
+        "phone": "1544-0009",
+        "appImage": "",
+        "steps": [
+            {
+                "title": "Open KakaoTalk",
+                "description": "Search for 부산도시가스 (Busan City Gas) and add the official channel.",
+                "image": "images/gas-bill-step1.png",
+                "korean": "부산도시가스",
+                "english": "Busan City Gas"
+            },
+            {
+                "title": "Register your account",
+                "description": "Tap 가입/관리 (Registration and Management).",
+                "image": "images/gas-bill-step2.png",
+                "korean": "가입/관리",
+                "english": "Registration and management"
+            },
+            {
+                "title": "Check and pay your bill",
+                "description": "Tap 요금조회납부 (Check and Pay Bills) and follow the instructions.",
+                "image": "images/gas-bill-step3.png",
+                "korean": "요금조회납부",
+                "english": "Check and pay bills"
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "gpa-calculator",
+        "title": "GPA Calculator",
+        "category": "university",
+        "type": "guide",
+        "icon": "🎓",
+        "description": "Calculate your semester GPA using your grades and credits.",
+        "keywords": [
+            "GPA",
+            "CGPA",
+            "grades",
+            "credits",
+            "학점"
+        ],
+        "website": "",
+        "phone": "",
+        "appImage": "",
+        "steps": [
+            {
+                "title": "Add subjects",
+                "description": "Use one row per subject. Tap + Add Subject for another row.",
+                "korean": "과목 추가",
+                "english": "Add subject",
+                "image": "images/gpa-calculator-step1.png"
+            },
+            {
+                "title": "Enter credits and grades",
+                "description": "Enter the credits and select a grade. Leave pass/fail courses blank.",
+                "korean": "학점",
+                "english": "Credits",
+                "image": "images/gpa-calculator-step2.png"
+            },
+            {
+                "title": "Calculate your GPA",
+                "description": "Tap Calculate GPA to see your weighted average and total graded credits.",
+                "korean": "평점 계산",
+                "english": "Calculate GPA",
+                "image": "images/gpa-calculator-step3.png"
+            }
+        ],
+        "verified": true
+    },
+    {
+        "id": "alba-cheonguk",
+        "title": "Alba Cheonguk (알바천국) — Create an Account",
+        "category": "work",
+        "type": "guide",
+        "icon": "💼",
+        "description": "Sign up as a job seeker and search for nearby part-time work.",
+        "keywords": [
+            "employment",
+            "part-time jobs",
+            "알바",
+            "회원가입",
+            "alba",
+            "albacheonguk",
+            "개인회원"
+        ],
+        "website": "https://www.alba.co.kr",
+        "phone": "",
+        "appImage": "images/albacheonguk-logo.png",
+        "appLink": "https://play.google.com/store/apps/details?id=kr.co.alba.webappalba.m",
+        "iosLink": "https://apps.apple.com/kr/app/id996325726",
+        "steps": [
+            {
+                "title": "Download Alba Cheonguk",
+                "description": "Use the Android or iPhone link above. Install 알바천국 (Alba Cheonguk) and open it.",
+                "image": "images/alba-cheonguk-step1.png",
+                "korean": "알바천국",
+                "english": "Alba Cheonguk"
+            },
+            {
+                "title": "Open the sign-up page",
+                "description": "Look for 회원가입 (Sign up). If you do not see it, check 로그인 (Log in).",
+                "image": "images/alba-cheonguk-step2.png",
+                "verified": false,
+                "korean": "회원가입",
+                "english": "Sign up"
+            },
+            {
+                "title": "Choose a personal account",
+                "description": "Select 개인회원 (Personal member). This option is for people looking for work.",
+                "image": "images/alba-cheonguk-step3.png",
+                "verified": false,
+                "korean": "개인회원",
+                "english": "Personal member"
+            },
+            {
+                "title": "Verify your phone",
+                "description": "Choose 휴대폰 인증 (Mobile phone verification). Enter your number and follow the prompts. If you get a text, enter the 인증번호 (Verification code) in the app.",
+                "image": "images/alba-cheonguk-step4.png",
+                "verified": false,
+                "korean": "휴대폰 인증",
+                "english": "Mobile phone verification"
+            },
+            {
+                "title": "Enter your account details",
+                "description": "Fill in the fields marked 필수 (Required). If asked, choose an 아이디 (User ID) and 비밀번호 (Password). Review the terms.",
+                "image": "images/alba-cheonguk-step5.png",
+                "verified": false,
+                "korean": "필수",
+                "english": "Required"
+            },
+            {
+                "title": "Finish and search for jobs",
+                "description": "Tap 가입하기 (Sign up) to finish. Look for 지역별 알바 (Jobs by area), select your area and open a listing to check the hours and pay.",
+                "image": "images/alba-cheonguk-step6.png",
+                "verified": false,
+                "korean": "가입하기",
+                "english": "Sign up"
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "albamon",
+        "title": "Albamon (알바몬) — Create an Account",
+        "category": "work",
+        "type": "guide",
+        "icon": "🔎",
+        "description": "Create a personal account and find jobs by area and schedule.",
+        "keywords": [
+            "employment",
+            "part-time jobs",
+            "알바",
+            "회원가입",
+            "alba mon",
+            "개인회원"
+        ],
+        "website": "https://www.albamon.com",
+        "phone": "",
+        "appImage": "images/albamon-logo.png",
+        "appLink": "https://play.google.com/store/apps/details?id=com.albamon.app",
+        "iosLink": "https://apps.apple.com/kr/app/id382535825",
+        "steps": [
+            {
+                "title": "Download Albamon",
+                "description": "Use the Android or iPhone link above. Install 알바몬 (Albamon) and open it.",
+                "image": "images/albamon-step1.png",
+                "korean": "알바몬",
+                "english": "Albamon"
+            },
+            {
+                "title": "Find the sign-up option",
+                "description": "Look for 회원가입 (Sign up) on the 로그인 (Log in) screen.",
+                "image": "images/albamon-step2.png",
+                "verified": false,
+                "korean": "회원가입",
+                "english": "Sign up"
+            },
+            {
+                "title": "Choose a personal account",
+                "description": "Select 개인회원 (Personal member) to look for work.",
+                "image": "images/albamon-step3.png",
+                "verified": false,
+                "korean": "개인회원",
+                "english": "Personal member"
+            },
+            {
+                "title": "Verify your identity",
+                "description": "Choose a sign-up method shown in the app. Follow the 본인인증 (Identity verification) prompts for that method.",
+                "image": "images/albamon-step4.png",
+                "verified": false,
+                "korean": "본인인증",
+                "english": "Identity verification"
+            },
+            {
+                "title": "Finish creating your account",
+                "description": "Fill in the fields marked 필수 (Required). Review the terms and tap 가입하기 (Sign up) if shown. Log in if asked.",
+                "image": "images/albamon-step5.png",
+                "verified": false,
+                "korean": "필수",
+                "english": "Required"
+            },
+            {
+                "title": "Find part-time jobs",
+                "description": "Open 채용정보 (Job listings). Choose 지역 (Area) and 근무시간 (Working hours) if available. Tap 검색 (Search). Open a job to check the pay, shifts and how to apply.",
+                "image": "images/albamon-step6.png",
+                "verified": false,
+                "korean": "채용정보",
+                "english": "Job listings"
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "karrot",
+        "title": "Karrot (당근) — Create an Account",
+        "category": "work",
+        "type": "guide",
+        "icon": "🥕",
+        "description": "Set up your neighborhood profile and browse local part-time jobs.",
+        "keywords": [
+            "employment",
+            "part-time jobs",
+            "알바",
+            "회원가입",
+            "daangn",
+            "당근알바",
+            "동네인증"
+        ],
+        "website": "https://www.daangn.com",
+        "phone": "",
+        "appImage": "images/karrot-logo.png",
+        "appLink": "https://play.google.com/store/apps/details?id=com.towneers.www",
+        "iosLink": "https://apps.apple.com/kr/app/id1018769995",
+        "steps": [
+            {
+                "title": "Download Karrot",
+                "description": "Use the Android or iPhone link above. Install 당근 (Karrot) and open it.",
+                "image": "images/karrot-step1.png",
+                "korean": "당근",
+                "english": "Karrot"
+            },
+            {
+                "title": "Set your neighborhood",
+                "description": "Look for 내 동네 설정 (Set my neighborhood). Search for your neighborhood and select it.",
+                "image": "images/karrot-step2.png",
+                "verified": false,
+                "korean": "내 동네 설정",
+                "english": "Set my neighborhood"
+            },
+            {
+                "title": "Register your phone number",
+                "description": "Enter your 휴대폰 번호 (Mobile phone number). Tap 인증문자 받기 (Get verification text) if shown.",
+                "image": "images/karrot-step3.png",
+                "verified": false,
+                "korean": "휴대폰 번호",
+                "english": "Mobile phone number"
+            },
+            {
+                "title": "Enter the SMS code",
+                "description": "Type the code from the text into 인증번호 (Verification code). Tap 확인 (Confirm). Never share this code with anyone.",
+                "image": "images/karrot-step4.png",
+                "verified": false,
+                "korean": "인증번호",
+                "english": "Verification code"
+            },
+            {
+                "title": "Complete your profile",
+                "description": "Choose a 닉네임 (Nickname) for your 프로필 (Profile). Add a photo if you like, then tap 완료 (Done).",
+                "image": "images/karrot-step5.png",
+                "verified": false,
+                "korean": "닉네임",
+                "english": "Nickname"
+            },
+            {
+                "title": "Verify your neighborhood",
+                "description": "While in your neighborhood, look for 동네인증 (Verify neighborhood). Allow location access when asked and confirm the area shown.",
+                "image": "images/karrot-step6.png",
+                "verified": false,
+                "korean": "동네인증",
+                "english": "Verify neighborhood"
+            },
+            {
+                "title": "Browse local jobs",
+                "description": "Open 알바 (Part-time jobs) or 당근알바 (Karrot Jobs). Select a nearby listing to see the hours, pay and location.",
+                "image": "images/karrot-step7.png",
+                "verified": false,
+                "korean": "알바",
+                "english": "Part-time jobs"
+            }
+        ],
+        "verified": false
+    },
+    {
+        "id": "bank-hana",
+        "example": "signing",
+        "title": "Hana Bank – Gwangalli",
+        "description": "Students report opening an account before receiving a residence card (ARC).",
+        "category": "money",
+        "section": "Bank Account Opening",
+        "type": "guide",
+        "icon": "🏦",
+        "keywords": [
+            "finance",
+            "bank account",
+            "ARC",
+            "통장",
+            "부산 광안리 하나은행"
+        ],
+        "appImage": "images/hana-banking.png",
+        "website": "https://www.kebhana.com/",
+        "status": "Student report only · No-ARC opening is unverified.",
+        "documents": [
+            ["Ask whether Hana accepts a passport without an ARC."],
+            ["Confirm whether you need proof of enrollment or address."],
+            ["Bring the originals the branch confirms."]
+        ],
+        "verified": false,
+        "links": [],
+        "map": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EA%B4%91%EC%95%88%EB%A6%AC%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89",
+        "steps": [
+            {
+                "title": "Find the branch",
+                "korean": "영업점 찾기",
+                "english": "Find the branch",
+                "description": "Check the current branch name, address and hours with Hana before traveling. The map shows search results.",
+                "image": ""
+            },
+            {
+                "title": "Can I apply without an ARC?",
+                "korean": "외국인등록증 없이 가능한가요?",
+                "english": "Can I apply without an ARC?",
+                "description": "Tell staff when you expect your card. Ask what original documents they will accept and whether you need an appointment.",
+                "image": ""
+            },
+            {
+                "title": "Apply in person",
+                "korean": "계좌 개설",
+                "english": "Apply in person",
+                "description": "Bring the documents the branch confirms. Before signing, ask about transfer limits, fees and any return visit after your ARC arrives.",
+                "image": ""
+            }
+        ]
+    },
+    {
+        "id": "bank-woori",
+        "example": "waiting",
+        "title": "Woori Bank – Daeyeon",
+        "description": "Check which IDs the Daeyeon branch accepts before visiting.",
+        "category": "money",
+        "section": "Bank Account Opening",
+        "type": "guide",
+        "icon": "🏦",
+        "keywords": [
+            "finance",
+            "bank account",
+            "ARC",
+            "통장",
+            "부산 대연동 우리은행"
+        ],
+        "appImage": "images/woori-banking.png",
+        "website": "https://www.wooribank.com/",
+        "status": "General bank guidance · Daeyeon requirements pending verification.",
+        "documents": [
+            ["Check whether you can use your ARC or passport."],
+            ["For a passport, confirm which extra proof Woori accepts."],
+            ["Ask about a home-country ID, credit card or Korean utility receipt."]
+        ],
+        "verified": false,
+        "links": [
+            [
+                "Woori · banking guide for foreigners",
+                "https://spib.wooribank.com/pib/Dream?withyou=ENENG0688"
+            ]
+        ],
+        "map": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8C%80%EC%97%B0%EB%8F%99%20%EC%9A%B0%EB%A6%AC%EC%9D%80%ED%96%89",
+        "steps": [
+            {
+                "title": "Confirm the location",
+                "korean": "영업점 안내",
+                "english": "Confirm the location",
+                "description": "Use the map search and confirm the exact office with Woori. Ask whether it opens accounts for international students.",
+                "image": ""
+            },
+            {
+                "title": "Confirm documents",
+                "korean": "필요 서류",
+                "english": "Confirm documents",
+                "description": "Explain whether you have your ARC. Ask about proof of the purpose of the account and any additional documents.",
+                "image": ""
+            },
+            {
+                "title": "Request a deposit account",
+                "korean": "입출금통장",
+                "english": "Request a deposit account",
+                "description": "Bring the confirmed originals. Review the account terms and ask about daily limits before signing.",
+                "image": ""
+            }
+        ]
+    },
+    {
+        "id": "bank-bnk",
+        "example": "desk",
+        "title": "BNK Busan Bank – BUFS",
+        "description": "BUFS describes a passport option before ARC issuance for its students.",
+        "category": "money",
+        "section": "Bank Account Opening",
+        "type": "guide",
+        "icon": "🏦",
+        "keywords": [
+            "finance",
+            "bank account",
+            "ARC",
+            "통장",
+            "부산외국어대학교 글로벌센터 부산은행"
+        ],
+        "appImage": "images/bnk-banking.png",
+        "website": "https://www.busanbank.co.kr/",
+        "status": "University guidance · Confirm current semester rules with BUFS and the bank.",
+        "documents": [
+            ["Contact the BUFS international office about booking a visit."],
+            ["Prepare your enrollment certificate and ARC."],
+            ["Without an ARC, confirm the passport option and extra proof with BUFS."]
+        ],
+        "verified": true,
+        "links": [
+            [
+                "BUFS · campus bank instructions",
+                "https://oiaglobal.bufs.ac.kr/bank"
+            ]
+        ],
+        "map": "https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EC%99%B8%EA%B5%AD%EC%96%B4%EB%8C%80%ED%95%99%EA%B5%90%20%EA%B8%80%EB%A1%9C%EB%B2%8C%EC%84%BC%ED%84%B0%20%EB%B6%80%EC%82%B0%EC%9D%80%ED%96%89",
+        "steps": [
+            {
+                "title": "Book a visit",
+                "korean": "방문 예약",
+                "english": "Book a visit",
+                "description": "Contact the international office first. BUFS says students need a reservation at the start of the semester. Confirm availability at 051-512-0301.",
+                "image": ""
+            },
+            {
+                "title": "Bring proof of enrollment",
+                "korean": "재학증명서",
+                "english": "Bring proof of enrollment",
+                "description": "Bring your confirmed documents to Global Center A121. Tell staff if your residence card has not arrived.",
+                "image": ""
+            },
+            {
+                "title": "Complete the application",
+                "korean": "신청서",
+                "english": "Complete the application",
+                "description": "Fill in the form with staff. For the passport route, BUFS says you must reopen the account after receiving your ARC and lists a ₩6,000 fee. Confirm this before applying.",
+                "image": ""
+            }
+        ]
+    },
+    {
+        "id": "bank-toss",
+        "title": "Toss Bank – Online",
+        "description": "Apply in the Toss app with an eligible Korean residence ID.",
+        "category": "money",
+        "section": "Bank Account Opening",
+        "type": "guide",
+        "icon": "🏦",
+        "keywords": [
+            "finance",
+            "bank account",
+            "ARC",
+            "통장",
+            "토스뱅크"
+        ],
+        "appImage": "images/toss-banking.png",
+        "website": "https://www.tossbank.com/",
+        "status": "Toss Bank guidance · Approval depends on identity checks.",
+        "documents": [
+            ["Prepare one ID accepted by Toss. A passport alone is insufficient."],
+            ["Verify your identity in the app."],
+            ["Check your transaction limits."]
+        ],
+        "documentNote": "Accepted IDs include a residence card (외국인등록증), permanent resident card (영주증) or domestic residence report card (국내거소신고증).",
+        "verified": true,
+        "links": [
+            [
+                "Toss Bank · ID and phone options",
+                "https://www.tossbank.com/articles/foreigner"
+            ]
+        ],
+        "steps": [
+            {
+                "title": "Find the account",
+                "korean": "토스뱅크 통장",
+                "english": "Find the account",
+                "description": "Open Toss and find the Toss Bank account. Review the conditions for foreign residents. This is an online application.",
+                "image": ""
+            },
+            {
+                "title": "Verify your identity",
+                "korean": "본인확인",
+                "english": "Verify your identity",
+                "description": "Follow the app prompts with your eligible ID. If you have no Korean phone number, check the bank’s electronic passport verification instructions.",
+                "image": ""
+            },
+            {
+                "title": "Review transaction limits",
+                "korean": "거래 한도",
+                "english": "Review transaction limits",
+                "description": "Complete the checks in Toss and review the result. Check your limits before using a new account for large payments.",
+                "image": ""
+            }
+        ]
+    },
+    {
+        "id": "tax-login",
+        "title": "Create a Hometax Account",
+        "description": "Register as an individual and sign in to Hometax as an international student.",
+        "status": "The National Tax Service (NTS) describes general registration. If the form only accepts a Korean resident registration number, ask your tax office how to register with your foreign ID.",
+        "links": [
+            [
+                "NTS · membership FAQ",
+                "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=15559&nttSn=1535"
+            ]
+        ],
+        "category": "money",
+        "section": "Tax Services",
+        "type": "guide",
+        "icon": "🧾",
+        "keywords": [
+            "finance",
+            "tax",
+            "hometax",
+            "sontax",
+            "홈택스",
+            "손택스",
+            "로그인",
+            "회원가입",
+            "본인인증",
+            "Tax Services",
+            "Tax & Refunds"
+        ],
+        "website": "https://www.hometax.go.kr/",
+        "appImage": "images/sontax-banking.png",
+        "verified": false,
+        "steps": [
+            {
+                "title": "Start registration",
+                "korean": "회원가입",
+                "english": "Sign up",
+                "description": "Open the official Hometax website and select 회원가입 at the top. If you already have an account, go straight to step 5."
+            },
+            {
+                "title": "Choose your account type",
+                "korean": "개인",
+                "english": "Individual",
+                "description": "Select 개인 for a personal account. Continue only if the identification option shown matches your own ID."
+            },
+            {
+                "title": "Verify your identity",
+                "korean": "본인인증",
+                "english": "Identity verification",
+                "description": "Choose an available method you can use. The NTS lists a digital certificate, a mobile phone in your name or a credit card in your name. Complete the verification on Hometax."
+            },
+            {
+                "title": "Complete your profile",
+                "korean": "이용약관동의 → 회원정보입력 → 회원가입완료",
+                "english": "Agree to terms → Enter account details → Complete registration",
+                "description": "Read the terms and review the required agreements. Enter your details, check them and finish registration."
+            },
+            {
+                "title": "Sign in",
+                "korean": "로그인",
+                "english": "Log in",
+                "description": "Return to Hometax and select 로그인. Use an available sign-in method to access your account."
+            }
+        ]
+    },
+    {
+        "id": "tax-income",
+        "title": "Check Your Tax",
+        "description": "Check reported income, tax withheld from your pay and national taxes you paid directly.",
+        "status": "Compare records for the same tax year. Keep your payslips and payment receipts nearby.",
+        "links": [
+            [
+                "NTS · Income and withholding records",
+                "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1347979"
+            ],
+            [
+                "NTS · reported income and corrections",
+                "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239045"
+            ]
+        ],
+        "category": "money",
+        "section": "Tax Services",
+        "type": "guide",
+        "icon": "🧾",
+        "keywords": [
+            "finance",
+            "tax",
+            "hometax",
+            "sontax",
+            "홈택스",
+            "손택스",
+            "나의 홈택스",
+            "지급명세서",
+            "지급자",
+            "Tax Services",
+            "Tax & Refunds",
+            "3.3%",
+            "year-end settlement",
+            "withholding",
+            "paid taxes",
+            "납부내역",
+            "원천징수",
+            "연말정산"
+        ],
+        "website": "https://www.hometax.go.kr/",
+        "appImage": "images/sontax-banking.png",
+        "verified": false,
+        "steps": [
+            {
+                "title": "Open your income records",
+                "korean": "나의 홈택스 → 소득·연말정산",
+                "english": "My Hometax → Income and year-end settlement",
+                "description": "Sign in with 로그인 (Log in). Open 나의 홈택스 and choose 소득·연말정산."
+            },
+            {
+                "title": "Check income reported by payers",
+                "korean": "(일용·간이·용역)본인 소득내역 확인",
+                "english": "Check my daily work, simplified or service income records",
+                "description": "For income reported under these categories, open this option. Compare the payer and amount for each job with your own records. For annual wage statements, continue to step 3."
+            },
+            {
+                "title": "Review withholding",
+                "korean": "지급명세서(원천징수 내역)등 조회",
+                "english": "View payment statements and withholding records",
+                "description": "In the same menu, look for the statement for your employer and tax year. Compare the income and 원천징수 (tax withheld) with your payslips. Ask the payer about missing or incorrect amounts."
+            },
+            {
+                "title": "Check tax payments separately",
+                "korean": "납부·고지·환급 → 납부내역/세액계산 → 납부내역 조회",
+                "english": "Payments, notices and refunds → Payment history and tax calculation → View payment history",
+                "description": "Open the payments menu and look up your national tax payments. Compare the tax type and amount with your receipts. Use the statement in step 3 for amounts withheld by an employer."
+            }
+        ],
+        "aliases": [
+            "tax-withholding",
+            "tax-year"
+        ]
+    },
+    {
+        "id": "tax-claim",
+        "title": "Apply for a Tax Refund",
+        "description": "Check whether you overpaid, file through Hometax or collect an approved refund.",
+        "status": "A refund may be due if tax paid or withheld exceeds your final tax. A 3.3% deduction alone does not guarantee a refund.",
+        "links": [
+            [
+                "NTS · Regular filing instructions",
+                "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238910&mi=40296"
+            ],
+            [
+                "NTS · Late refund filing",
+                "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1349690"
+            ],
+            [
+                "NTS · refund lookup and payment screens",
+                "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1355828"
+            ]
+        ],
+        "category": "money",
+        "section": "Tax Services",
+        "type": "guide",
+        "icon": "🧾",
+        "keywords": [
+            "finance",
+            "tax",
+            "hometax",
+            "sontax",
+            "홈택스",
+            "손택스",
+            "종합소득세 신고",
+            "미수령",
+            "지급신청",
+            "환급계좌개설(변경)신고",
+            "Tax Services",
+            "Tax & Refunds",
+            "납부·고지·환급",
+            "환급금 상세조회",
+            "지급구분",
+            "eligibility",
+            "기한후 환급신고"
+        ],
+        "website": "https://www.hometax.go.kr/",
+        "appImage": "images/sontax-banking.png",
+        "verified": false,
+        "steps": [
+            {
+                "title": "Check for an existing refund",
+                "korean": "납부·고지·환급 → 환급금 상세조회",
+                "english": "Payments, notices and refunds → Refund details",
+                "description": "Sign in, open refund details, select 조회기간 (date range) and 전체 (All), then choose 조회 (Search). 지급완료 means paid. For 미수령 (unclaimed), skip to step 5. An empty list does not rule out a refund. The NTS example shows another tax type.",
+                "image": "images/nts-refunds.jpg",
+                "highlight": [
+                    93,
+                    26,
+                    5,
+                    10
+                ]
+            },
+            {
+                "title": "Choose the right filing route",
+                "korean": "세금신고 → 종합소득세 신고",
+                "english": "Tax filing → Global income tax return",
+                "description": "If you need to file a regular return, choose the form for your income and follow step 3. If NTS offers a late refund filing for an unfiled year, go to step 4 instead. If you already filed or are unsure which route applies, check with your tax office before filing again."
+            },
+            {
+                "title": "For a regular return, review and file",
+                "korean": "정기신고 작성 → 지방소득세 신고하기",
+                "english": "Prepare regular return → File local income tax",
+                "description": "Check the year, income, deductions and tax already paid against your records. Review whether the calculation shows 환급세액 (refund amount) or tax due. Complete and submit the correct return, then follow the local income tax filing link. Skip step 4."
+            },
+            {
+                "title": "For an NTS late refund offer, check the estimate",
+                "korean": "종합소득세 기한후 환급신고 → 이대로 신고하기",
+                "english": "Late global income tax refund filing → File as shown",
+                "description": "Open the late refund shortcut. Check the year, proposed refund, contact details and refund account. Review the filing confirmation and privacy consent. Select 이대로 신고하기 only if the details are correct and you agree."
+            },
+            {
+                "title": "Collect an approved, unclaimed refund",
+                "korean": "지급신청",
+                "english": "Request payment",
+                "description": "Only use this step if an unpaid refund is listed with 지급신청 (option 1 in step 1). Select it, choose your bank and enter 계좌번호 (account number) in your own name without hyphens. Check the details and select 지급신청 to request this payment.",
+                "image": "images/nts-payment.jpg",
+                "highlight": [
+                    49,
+                    87,
+                    10,
+                    10
+                ]
+            }
+        ],
+        "aliases": [
+            "tax-check"
+        ]
+    },
+    {
+        "id": "arc-lost",
+        "title": "Lost ARC",
+        "description": "Report a loss or theft and replace your card.",
+        "category": "visa",
+        "type": "guide",
+        "compact": true,
+        "keywords": [
+            "stolen",
+            "분실",
+            "재발급"
+        ],
+        "steps": [],
+        "tasks": [
+            ["Report the loss on HiKorea under 정보조회 → 등록증·거소증 분실신고."],
+            ["Report suspected theft to the police."],
+            ["Call 1345 to confirm your office and appointment."],
+            ["Write a loss statement."],
+            ["Pack your passport, reissue form, recent photo, statement and card fee."],
+            ["Visit the immigration office for your address.", "busan-annex"]
+        ],
+        "note": "A police report is not routinely required for ordinary loss. For theft, bring the report if immigration requests it.",
+        "links": [
+            [
+                "HiKorea",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            [
+                "Loss reporting",
+                "https://www.immigration.go.kr/bbs/immigration/47/574786/artclView.do"
+            ],
+            [
+                "Reissue rules",
+                "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031816355"
+            ],
+            [
+                "Call 1345",
+                "tel:1345"
+            ]
+        ],
+        "reviewed": "2026-12-12",
+        "serviceLinks": {}
+    },
+    {
+        "id": "address-change",
+        "title": "Address Change",
+        "description": "Report a move within 15 days.",
+        "category": "visa",
+        "type": "guide",
+        "compact": true,
+        "keywords": [
+            "housing",
+            "move",
+            "체류지 변경",
+            "구청",
+            "주민센터"
+        ],
+        "steps": [],
+        "tasks": [
+            ["Find a district office (구청), community center (행정복지센터) or immigration office."],
+            ["Confirm the office serves your new address."],
+            ["Bring your passport or ARC."],
+            ["Bring a lease, dorm receipt or accommodation confirmation."],
+            ["Report your move within 15 days if you’re a registered foreign student."]
+        ],
+        "links": [
+            [
+                "Government24",
+                "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000026&HighCtgCD=A01010"
+            ]
+        ],
+        "reviewed": "2026-12-12",
+        "maps": [
+            [
+                "District office",
+                "구청"
+            ],
+            [
+                "Community center",
+                "행정복지센터"
+            ],
+            [
+                "Immigration",
+                "출입국 외국인청"
+            ]
+        ],
+        "serviceLinks": {
+            "address-change": [
+                "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12700000026&HighCtgCD=A01010",
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.hikorea.go.kr/Main.pt"
+            ]
+        },
+        "aliases": [
+            "housing-proof",
+            "district-office",
+            "community-center"
+        ]
+    },
+    {
+        "id": "busan-annex",
+        "officePhotos": [
+            { "example": "passport" },
+            { "example": "reception" }
+        ],
+        "title": "Immigration Office",
+        "description": "Busan locations, phone numbers and directions.",
+        "category": "visa",
+        "type": "guide",
+        "compact": true,
+        "keywords": [
+            "busan",
+            "appointment",
+            "hikorea",
+            "출입국"
+        ],
+        "steps": [],
+        "bullets": [],
+        "links": [
+            [
+                "Busan 051-461-3126",
+                "tel:0514613126"
+            ],
+            [
+                "Immigration directory",
+                "https://www.immigration.go.kr/immigration/2058/subview.do"
+            ],
+            [
+                "HiKorea",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            [
+                "Call 1345",
+                "tel:1345"
+            ]
+        ],
+        "reviewed": "2026-12-12",
+        "maps": [
+            [
+                "Annex · student visas, stay and ARC services",
+                "부산 중구 충장대로 7",
+                "7 Chungjang-daero, Jung-gu · Kyobo Life building"
+            ],
+            [
+                "Main office · maritime and enforcement matters",
+                "부산 중구 충장대로 22-1",
+                "22-1 Chungjang-daero, Jung-gu"
+            ]
+        ],
+        "aliases": [
+            "arc-first",
+            "hikorea-book",
+            "extend-d2",
+            "extend-d4",
+            "student-work",
+            "stay-check"
+        ],
+        "serviceLinks": {
+            "arc-first": [
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            "hikorea-book": [
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.immigration.go.kr/immigration/2058/subview.do",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            "student-work": [
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            "stay-check": [
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.visa.go.kr/",
+                "https://www.hikorea.go.kr/Main.pt"
+            ],
+            "busan-annex": [
+                "https://www.immigration.go.kr/immigration/2058/subview.do",
+                "https://www.hikorea.go.kr/Main.pt"
+            ]
+        }
+    },
+    {
+        "id": "visa-journey",
+        "title": "Visa Journey",
+        "description": "Compare study, work and residence routes.",
+        "category": "visa",
+        "type": "guide",
+        "compact": true,
+        "keywords": [
+            "student",
+            "job search",
+            "employment",
+            "residency",
+            "permanent",
+            "D-2",
+            "D-10",
+            "E-7",
+            "F-2",
+            "F-5",
+            "E-1",
+            "E-3"
+        ],
+        "steps": [],
+        "bullets": [],
+        "links": [],
+        "reviewed": "2026-12-12",
+        "paths": [
+            [
+                "D-2",
+                "D-10",
+                "E-7"
+            ],
+            [
+                "D-2",
+                "E-7"
+            ],
+            [
+                "D-10",
+                "E-1"
+            ],
+            [
+                "D-10",
+                "E-3"
+            ],
+            [
+                "E-7",
+                "F-2",
+                "F-5"
+            ]
+        ],
+        "routeNames": [
+            "Find a job after graduation",
+            "Start work with a job offer",
+            "Teach at a university",
+            "Join a research team",
+            "Move toward permanent residence"
+        ],
+        "references": {
+            "study": [
+                "Study in Korea · Student visas",
+                "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"
+            ],
+            "language": [
+                "Study in Korea · TOPIK and admission",
+                "https://www.studyinkorea.go.kr/en/plan/examAndKoreanStudy.do"
+            ],
+            "search": [
+                "Study in Korea · Job search points (PDF, p. 4)",
+                "https://www.studyinkorea.go.kr/public/res/guide/employment_en.pdf#page=4"
+            ],
+            "stay": [
+                "Study in Korea · Change of status",
+                "https://www.studyinkorea.go.kr/en/life/residenceAndStayInfo.do"
+            ],
+            "work": [
+                "Study in Korea · Employment and residence",
+                "https://www.studyinkorea.go.kr/en/work/aboutForeignerEmploymentSystem.do?tab=full-time"
+            ],
+            "exemption": [
+                "Korea Immigration Service · Graduate routes (PDF, p. 11)",
+                "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=11"
+            ],
+            "jobs": [
+                "Korea Immigration Service · Professional roles (PDF, p. 6)",
+                "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=6"
+            ],
+            "occupation": [
+                "Korea Immigration Service · E-7 occupation guide (Korean)",
+                "https://www.immigration.go.kr/sites/immigration/file/e7guide.html"
+            ],
+            "pay": [
+                "Ministry of Justice · 2026 E-7 pay notice (Korean PDF)",
+                "https://www.immigration.go.kr/bbs/immigration/211/488810/download.do"
+            ],
+            "residence": [
+                "Korea Immigration Service · F-2-7 routes (PDF, p. 34)",
+                "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=34"
+            ],
+            "settle": [
+                "Korea Immigration Service · Permanent residence (PDF, p. 10)",
+                "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do#page=10"
+            ]
+        },
+        "visas": {
+            "D-2": {
+                "label": "Study",
+                "title": "Degree study",
+                "kind": "study",
+                "purpose": [
+                    "Study for a degree at a Korean college or university."
+                ],
+                "eligible": [
+                    "Students admitted to an eligible associate, bachelor’s, master’s or doctoral program."
+                ],
+                "topik": [
+                    "Many Korean-taught degree programs expect TOPIK 3 or higher for admission. Check your program’s language policy."
+                ],
+                "income": [
+                    "Show how you will fund your studies. Confirm the amount with your school and consulate."
+                ],
+                "documents": [
+                    "Application, passport, recent photo and admission letter.",
+                    "School registration copy, education records and proof of funds.",
+                    "Family records if using parents’ bank statements. TB test if requested."
+                ],
+                "notes": [
+                    "Approaching graduation? Prepare a D-10 job search plan or check whether an existing job offer qualifies for a direct work visa."
+                ],
+                "refs": [
+                    "study",
+                    "language",
+                    "work"
+                ]
+            },
+            "D-10": {
+                "label": "Job search",
+                "title": "Professional job search · D-10-1",
+                "kind": "search",
+                "purpose": [
+                    "Look for eligible professional work in the E-1 to E-7 categories."
+                ],
+                "eligible": [
+                    "Graduates with a qualifying degree, typically a bachelor’s or higher. A Korean associate degree can also qualify.",
+                    "From D-2, prepare a job search plan and confirm your graduation evidence."
+                ],
+                "topik": [
+                    "A valid TOPIK 4+ may qualify recent Korean graduates for a points exemption. It is not a universal minimum.",
+                    "Ask about the three-year graduation window and accepted Korea Immigration and Integration Program (KIIP) alternatives."
+                ],
+                "income": [
+                    "Check proof of living expenses. Study in Korea lists an exemption for a first D-2 to D-10 change."
+                ],
+                "points": [
+                    "Published benchmark: at least 60 total points, including at least 20 basic points, unless exempt. Confirm the current table."
+                ],
+                "documents": [
+                    "Change application, passport, photo, residence card and address evidence.",
+                    "Degree certificate and job search plan. Include language, experience and funding records as applicable."
+                ],
+                "notes": [
+                    "General labor is outside this route.",
+                    "After an offer, check the job code and obtain the appropriate work status before starting regular employment."
+                ],
+                "refs": [
+                    "search",
+                    "exemption",
+                    "stay"
+                ]
+            },
+            "E-7": {
+                "label": "Work",
+                "title": "Designated professional work · E-7-1",
+                "kind": "work",
+                "purpose": [
+                    "Work for an eligible employer in a designated occupation."
+                ],
+                "eligible": [
+                    "From D-10, match your actual duties to an occupation code and get a signed contract.",
+                    "Direct from D-2, check prospective graduation and D-10 eligibility as well as the job requirements.",
+                    "A related Korean degree may waive experience requirements. Check your major, degree level and experience against the specific job code."
+                ],
+                "topik": [
+                    "Check your occupation and employer. No single TOPIK minimum was verified across E-7 roles."
+                ],
+                "income": [
+                    "E-7-1 standard minimum: ₩31,120,000 per year, 1 February–31 December 2026.",
+                    "Some occupations have separate wage rules. Check the notice for your filing date."
+                ],
+                "documents": [
+                    "Change application, passport, residence card and proof of address.",
+                    "Signed contract, employer registration, degree and relevant career records.",
+                    "Hiring justification or recommendation if required."
+                ],
+                "notes": [
+                    "Check employer hiring limits before accepting a start date.",
+                    "E-7-4 skilled worker points are a separate route."
+                ],
+                "refs": [
+                    "occupation",
+                    "pay",
+                    "work"
+                ]
+            },
+            "E-1": {
+                "label": "Teaching",
+                "title": "Professor · Higher education",
+                "kind": "teach",
+                "purpose": [
+                    "Teach, conduct academic research or supervise students at an eligible higher education institution."
+                ],
+                "eligible": [
+                    "Applicants with a qualifying academic appointment and the required academic or career credentials."
+                ],
+                "topik": [
+                    "Ask the institution which language qualifications the appointment requires."
+                ],
+                "income": [
+                    "Confirm the contract salary and any applicable minimum with the hiring institution and immigration."
+                ],
+                "documents": [
+                    "Change application, passport, residence card and proof of address.",
+                    "Appointment contract, institution registration, degrees and career certificates."
+                ],
+                "notes": [
+                    "From D-10, ask the university to confirm the role qualifies for E-1 before you start."
+                ],
+                "refs": [
+                    "jobs",
+                    "work"
+                ]
+            },
+            "E-3": {
+                "label": "Research",
+                "title": "Research appointment",
+                "kind": "research",
+                "purpose": [
+                    "Conduct qualifying natural science or advanced technology research."
+                ],
+                "eligible": [
+                    "Researchers with an eligible host and a role matching their academic or professional background."
+                ],
+                "topik": [
+                    "Confirm language requirements with the host institution and immigration."
+                ],
+                "income": [
+                    "Have the host verify your contract pay and any minimum for the research position."
+                ],
+                "documents": [
+                    "Change application, passport, residence card and proof of address.",
+                    "Research contract, host registration, degree and relevant experience records."
+                ],
+                "notes": [
+                    "From D-10, confirm the research field and host qualify for E-3. A research job title alone does not establish eligibility."
+                ],
+                "refs": [
+                    "jobs",
+                    "work"
+                ]
+            },
+            "F-2": {
+                "label": "Residence",
+                "title": "Points-based residence · F-2-7",
+                "kind": "residence",
+                "purpose": [
+                    "Apply for longer-term residence through a qualifying talent route."
+                ],
+                "eligible": [
+                    "For the professional route, check whether your E-7 subtype qualifies. Immigration guidance identifies E-7-1.",
+                    "Confirm how continuous residence is counted and whether you qualify for an exception."
+                ],
+                "topik": [
+                    "TOPIK or accepted KIIP evidence can improve your score. Check which certificates count."
+                ],
+                "income": [
+                    "Document your annual income. Confirm the tax year, income band and any minimum for your track."
+                ],
+                "points": [
+                    "Study in Korea lists 80 points for its graduate route. Verify the current threshold for your own E-7 to F-2 track.",
+                    "Review age, education, income, Korean proficiency and deductions."
+                ],
+                "documents": [
+                    "Application, passport, residence card, employment contract and degree.",
+                    "Official income records, language results and evidence for extra points."
+                ],
+                "notes": [
+                    "Holding E-7 alone does not qualify you. Ask immigration to confirm the eligible track before calculating points."
+                ],
+                "refs": [
+                    "residence",
+                    "work"
+                ]
+            },
+            "F-5": {
+                "label": "Settlement",
+                "title": "Permanent residence after F-2-7",
+                "kind": "settle",
+                "purpose": [
+                    "Settle permanently in Korea through the points-based resident route."
+                ],
+                "eligible": [
+                    "Immigration guidance describes more than three years in Korea on qualifying points-based F-2 status.",
+                    "Meet the applicable conduct, livelihood and integration requirements."
+                ],
+                "topik": [
+                    "Immigration lists KIIP level 5 completion as one way to show basic knowledge. Confirm accepted evidence before relying on TOPIK."
+                ],
+                "income": [
+                    "Verify the current livelihood threshold and whose income or assets may count."
+                ],
+                "documents": [
+                    "Application, passport, residence card and address evidence.",
+                    "Residence history, financial records and integration evidence. Confirm any criminal record checks."
+                ],
+                "notes": [
+                    "Time on other visa types may be treated differently. Confirm your qualifying dates before filing."
+                ],
+                "refs": [
+                    "settle"
+                ]
+            }
+        },
+        "aliases": [
+            "visa-d10",
+            "visa-e7",
+            "visa-e7-types",
+            "visa-e9",
+            "visa-f1",
+            "visa-f2",
+            "visa-f3",
+            "visa-f4",
+            "visa-f5",
+            "visa-f6"
+        ],
+        "serviceLinks": {
+            "visa-e7": [
+                "https://www.immigration.go.kr/sites/immigration/file/e7guide.html",
+                "https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do",
+                "https://www.hikorea.go.kr/Main.pt",
+                "https://www.visa.go.kr/"
+            ]
+        }
+    }
+]

@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Student Navigator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="navigator.css">
+    <script src="hero.js" defer></script>
+    <script src="stages.js" defer></script>
+    <script src="daily-life.js" defer></script>
+    <script src="services.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+                <defs><linearGradient id="sky" x2="1" y2="1"><stop stop-color="#8663ff"/><stop offset="1" stop-color="#303bd2"/></linearGradient></defs>
+                <rect width="40" height="40" rx="14" fill="url(#sky)"/>
+                <path d="M8 31 15 15 32 8 25 25Z" fill="#76f3da"/>
+                <path d="M15 15 32 8 25 25Z" fill="white"/>
+                <circle cx="20" cy="20" r="3" fill="#4642cb"/>
+            </svg>
+            <span>Student <b>Navigator</b></span>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#guides">Guides</a>
+            <a href="#tips">Discover</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-label="Student life in Korea" aria-roledescription="carousel">
+            <div class="hero-art" aria-hidden="true">
+                <img class="active" src="images/hero-1.png" fetchpriority="high" alt="">
+                <img src="images/hero-2.png" alt="">
+                <img src="images/hero-3.png" alt="">
+                <img src="images/hero-4.png" alt="">
+                <img class="campus" src="images/kyungsung-campus.jpg" width="1672" height="941" decoding="async" fetchpriority="low" alt="">
+            </div>
+            <div class="hero-inner">
+                <svg class="flight-path" viewBox="0 0 400 175" aria-hidden="true" fill="none">
+                    <path d="M5 168C68 151 101 52 189 91S173 159 177 97Q183 23 335 39" stroke="currentColor" stroke-width="2" stroke-dasharray="3 8" stroke-linecap="round"/>
+                    <circle cx="6" cy="168" r="5" fill="#a8ffe7"/>
+                    <g transform="translate(340 39) rotate(-18)">
+                        <path d="M0-15 46 0 0 15 8 0Z" fill="currentColor"/>
+                        <path d="M8 0H46L0 15Z" fill="#8eeedb"/>
+                    </g>
+                </svg>
+                <span class="hero-tag">Made for international students</span>
+                <h1>Student life, <em>simplified.</em></h1>
+                <div class="hero-points" aria-live="off">
+                    <ul class="active">
+                        <li>Explore Korea</li>
+                        <li>Navigate with confidence</li>
+                        <li>Find essential services</li>
+                    </ul>
+                    <ul aria-hidden="true">
+                        <li>Discover local places</li>
+                        <li>Find familiar food</li>
+                        <li>Feel at home</li>
+                    </ul>
+                    <ul aria-hidden="true">
+                        <li>Find part-time jobs</li>
+                        <li>Understand your visa</li>
+                        <li>Manage your finances</li>
+                    </ul>
+                    <ul aria-hidden="true">
+                        <li>Pay your bills</li>
+                        <li>Manage health insurance</li>
+                        <li>Make everyday life easier</li>
+                    </ul>
+                    <ul aria-hidden="true">
+                        <li>Browse guides by topic</li>
+                        <li>Discover student benefits</li>
+                        <li>Find useful shortcuts</li>
+                    </ul>
+                </div>
+                <form class="search-box" role="search">
+                    <input type="search" id="search" aria-label="Search guides"
+                        placeholder="What do you need help with?">
+                    <button id="search-btn" type="submit" aria-label="Search guides">
+                        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                    </button>
+                </form>
+                <button type="button" class="hero-toggle" aria-label="Pause slideshow"></button>
+            </div>
+        </section>
+
+        <section id="stages" aria-labelledby="stage-heading">
+            <h2 id="stage-heading">Find your stage of student life in Korea</h2>
+            <div id="stage-grid"></div>
+        </section>
+
+        <section class="categories">
+            <h2>Guides by Topic</h2>
+
+            <div class="category-grid">
+                <button data-category="all">All</button>
+                <button data-category="university">University</button>
+                <button data-category="health">Healthcare</button>
+                <button data-category="visa">Visa &amp; Immigration</button>
+                <button data-category="transport">Transportation</button>
+                <button data-category="money">Money &amp; Finance</button>
+                <button data-category="apps">Useful Apps</button>
+                <button data-category="housing">Daily Life</button>
+                <button data-category="utilities">Utilities</button>
+                <button data-category="work">Employment</button>
+            </div>
+        </section>
+
+        <section id="tips" hidden>
+            <h2>Did You Know?</h2>
+            <p>Discover useful benefits, shortcuts and hidden features.</p>
+            <div id="tips-grid" class="guide-grid"></div>
+        </section>
+
+        <section id="guides">
+            <h2 id="guide-heading">Available Guides</h2>
+            <button id="clear" hidden>Clear filters</button>
+            <p id="status" role="status"></p>
+            <button id="retry" hidden>Try again</button>
+            <div id="guide-grid" class="guide-grid"></div>
+        </section>
+
+    </main>
+
+    <div id="reader" hidden>
+        <header class="reader-nav">
+            <button id="back">← Back</button>
+            <button id="reader-home">Home</button>
+            <button id="close">Close ×</button>
+        </header>
+        <main id="guide-content" tabindex="-1"></main>
+    </div>
+
+    <footer>
+        <h3>Student Navigator</h3>
+        <p>Remember. Discover. Navigate.</p>
+        <p>Independent student guidance platform.</p>
+        <button type="button" id="share-site">Share Website</button>
+        <p id="share-status" role="status"></p>
+        <input id="share-url" aria-label="Website link to copy" readonly hidden>
+        <div class="social-icons" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1877f2"/><path fill="white" d="M14 23v-9h3l.5-3H14V9q0-2 2-2h2V4h-3q-5 0-5 5v2H7v3h3v9z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="#c32d77" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".5"/></svg>
+            <svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#fee500"/><path fill="#391e1e" d="M12 4a9.5 7.5 0 1 1-2.1 14.8L5 22l1.4-4.5A9.5 7.5 0 0 1 12 4"/><text x="12" y="13.7" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="6" fill="#fee500">TALK</text></svg>
+        </div>
+        <p>© 2026 Student Navigator</p>
+    </footer>
+
+</body>
+</html>
