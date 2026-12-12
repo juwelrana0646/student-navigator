@@ -140,6 +140,7 @@ body > main > section > h2, #stage-heading {
     box-shadow:var(--shadow);
     counter-increment:stage;
 }
+.stage-card:first-child::after { background:linear-gradient(180deg,#060d2926,transparent 20%,#08102814 43%,#081028bc 68%,#081028fa); }
 .stage-card .stage-photo,.stage-card::after { position:absolute; inset:0; width:100%; height:100%; border-radius:0; z-index:-2; }
 .stage-card::after {
     content:"";

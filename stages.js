@@ -48,7 +48,7 @@ const stages = [
         "id": "before-arriving",
         "title": "Before arriving",
         "description": "Plan your arrival, housing and first trip from the airport.",
-        "alt": "An airplane at Incheon Airport seen through a cabin window",
+        "alt": "A student with a suitcase looking out at a plane from the airport terminal",
         "tasks": [
             ["Confirm entry documents with your school or Korean consulate."],
             ["Confirm your arrival and move-in dates with your host."],
